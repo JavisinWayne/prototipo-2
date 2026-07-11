@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bar HZ | Bar tradicional en Madrid</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --black:#111;
+  --gold:#b8923b;
+  --bg:#f7f5f0;
+  --gray:#666;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:Inter,sans-serif;
+  color:var(--black);
+  background:#fff;
+}
+
+/* TOP NAV MINIMAL */
+.nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:18px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,.8);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+.nav strong{
+  font-family:"Playfair Display";
+  font-size:1.2rem;
+}
+.nav a{
+  text-decoration:none;
+  color:var(--black);
+  font-weight:600;
+}
+
+/* HERO SPLIT */
+.hero{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  min-height:100vh;
+}
+
+.hero-left{
+  background:#000;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:80px;
+  position:relative;
+}
+
+.hero-left h1{
+  font-family:"Playfair Display";
+  font-size:clamp(2.5rem,5vw,4rem);
+}
+
+.hero-left p{
+  margin-top:15px;
+  color:#ddd;
+  max-width:400px;
+}
+
+.hero-right{
+  background:url('https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1400&q=80') center/cover;
+}
+
+/* CTA FLOAT */
+.cta-box{
+  margin-top:30px;
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:12px 18px;
+  border-radius:999px;
+  font-weight:600;
+  text-decoration:none;
+}
+
+.btn-gold{
+  background:var(--gold);
+  color:#fff;
+}
+
+.btn-light{
+  background:#fff;
+  color:#000;
+}
+
+/* FLOAT CONTACT */
+.floating{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.floating a{
+  padding:12px 14px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:700;
+  font-size:.9rem;
+  box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+.call{background:var(--gold);color:#fff}
+.map{background:#111;color:#fff}
+
+/* STORY SECTION */
+.story{
+  padding:100px 20px;
+  background:var(--bg);
+}
+.story-container{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+}
+.story h2{
+  font-family:"Playfair Display";
+  font-size:2.5rem;
+}
+.story p{
+  margin-top:20px;
+  color:var(--gray);
+  line-height:1.8;
+}
+
+/* EXPERIENCE MENU */
+.experience{
+  padding:100px 20px;
+}
+.title{
+  text-align:center;
+  font-family:"Playfair Display";
+  font-size:2.5rem;
+  margin-bottom:50px;
+}
+
+.timeline{
+  max-width:900px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  border-left:3px solid var(--gold);
+  background:#fafafa;
+}
+
+.item span:first-child{
+  font-weight:600;
+}
+
+/* INFO GRID */
+.info{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+
+.hours{
+  background:#111;
+  color:#fff;
+  padding:80px;
+}
+.hours h3{
+  font-family:"Playfair Display";
+  margin-bottom:20px;
+}
+
+.location{
+  padding:80px;
+  background:#fff;
+}
+iframe{
+  width:100%;
+  height:300px;
+  border:0;
+  border-radius:12px;
+  margin-top:20px;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px;
+  background:#000;
+  color:#aaa;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero{
+    grid-template-columns:1fr;
+  }
+  .hero-right{
+    display:none;
+  }
+  .hero-left{
+    padding:60px 25px;
+    text-align:center;
+  }
+  .info{
+    grid-template-columns:1fr;
+  }
+  .floating{
+    flex-direction:row;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+  <strong>Bar HZ </strong>
+  <a href="tel:915519648">91 64 6</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>Bar HZ </h1>
+    <p>Bar tradicional en Madrid donde el vino, la tapa y la conversación forman parte de la experiencia.</p>
+
+    <div class="cta-box">
+      <a class="btn btn-gold" href="https://maps.app.goo.gl/D9qig3m8ing9RSRJA" target="_blank">Cómo llegar</a>
+      <a class="btn btn-light" href="tel:934551">Llamar</a>
+    </div>
+  </div>
+
+  <div class="hero-right"></div>
+</section>
+
+<!-- STORY -->
+<section class="story">
+  <div class="story-container">
+    <h2>Más que un bar, un punto de encuentro</h2>
+    <p>
+      En Bar HZ mantenemos la esencia de las antiguas bodegas madrileñas:
+      trato cercano, producto honesto y un ambiente donde siempre apetece quedarse un rato más.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE MENU -->
+<section class="experience">
+  <h2 class="title">Qué puedes encontrar</h2>
+
+  <div class="timeline">
+    <div class="item"><span>Vinos seleccionados</span><span>Ribera, Rioja, casa</span></div>
+    <div class="item"><span>Tapas clásicas</span><span>Jamón, tortilla, croquetas</span></div>
+    <div class="item"><span>Raciones para compartir</span><span>Calamares, bravas, ensaladilla</span></div>
+    <div class="item"><span>Ambiente de barrio</span><span>Auténtico Madrid</span></div>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="info">
+
+  <div class="hours">
+    <h3>Horario</h3>
+    <p>Lunes - Viernes<br>12:00 - 16:30 / 20:00 - 00:00</p><br>
+    <p>Sábado<br>12:00 - 01:00</p><br>
+    <p>Domingo<br>12:00 - 16:00</p>
+  </div>
+
+  <div class="location">
+    <h3 style="font-family:'Playfair Display';font-size:2rem;">Dónde estamos</h3>
+    <p>C. de WalI, 4000, Madrid</p>
+
+    <iframe src="https://www.google.com/maps?q=C.+de+Walia,+4,+Retiro,+28007+Madrid&output=embed"></iframe>
+  </div>
+
+</section>
+
+<!-- FLOATING ACTION -->
+<div class="floating">
+  <a class="call" href="tel:934551">📞 Llamar</a>
+  <a class="map" href="https://maps.app.goo.gl/D9qig3m8ing9RSRJA" target="_blank">📍 Ir</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  Bar HZ · Madrid · Bar tradicional
+</footer>
+
+</body>
+</html>
